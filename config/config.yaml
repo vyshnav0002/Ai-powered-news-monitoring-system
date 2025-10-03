@@ -1,0 +1,16 @@
+reddit:
+  client_id: "7-THgTK-0L8vYmcxK6T4TA"
+  client_secret: "POoBk0f2oMq_9UjTd0INk0nEdJEXgQ"
+  user_agent: "JustPassenger4832"
+  subreddits: ["worldnews", "news", "politics", "technology", "india"]
+
+rss_feeds:
+  BBC: "http://feeds.bbci.co.uk/news/rss.xml"
+  CNN: "http://rss.cnn.com/rss/edition.rss"
+  Reuters: "http://feeds.reuters.com/reuters/topNews"
+  NDTV: "https://feeds.feedburner.com/ndtvnews-top-stories"
+  Al Jazeera: "https://www.aljazeera.com/xml/rss/all.xml"
+
+aws:
+  region: "eu-north-1"
+  bucket_name: "my-project-data-bucket-news-24052025"

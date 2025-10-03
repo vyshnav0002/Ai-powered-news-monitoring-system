@@ -1,0 +1,7 @@
+newsenv/
+data/
+logs/
+__pycache__/
+*.pyc
+*.log
+*.json
